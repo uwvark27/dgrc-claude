@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Claude Code worktrees are nested checkouts of this repo. Without
+    // this, every source file is linted twice -- once here and once per
+    // worktree, on whatever branch that worktree has checked out.
+    ".claude/**",
   ]),
 ]);
 

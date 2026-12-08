@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-16">
@@ -12,13 +14,13 @@ export default function AboutPage() {
       <p className="mt-4 text-neutral-700">
         Whether you&apos;re training for a race or just looking for people to
         run with, DGRC welcomes runners of every pace. Check the{" "}
-        <a href="/events" className="underline">
+        <Link href="/events" className="underline">
           events calendar
-        </a>{" "}
+        </Link>{" "}
         for upcoming runs, or browse our{" "}
-        <a href="/run-routes" className="underline">
+        <Link href="/run-routes" className="underline">
           go-to routes
-        </a>
+        </Link>
         .
       </p>
     </div>
